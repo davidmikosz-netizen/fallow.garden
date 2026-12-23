@@ -4,6 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Garden of Finite Days — fallow.garden</title>
+  <meta name="description" content="An actuarial mindfulness calculator using U.S. SSA cohort data and lifestyle inputs to map remaining springs, weekends, and prime-vitality years locally." />
+  <meta property="og:title" content="The Garden of Finite Days — fallow.garden" />
+  <meta property="og:description" content="An actuarial mindfulness calculator using U.S. SSA cohort data and lifestyle inputs to map remaining springs, weekends, and prime-vitality years locally." />
+  <meta property="og:url" content="https://fallow.garden/episodes/gardenoffinitedays/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
   <link rel="canonical" href="https://fallow.garden/episodes/gardenoffinitedays/" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>"> 
   <script data-goatcounter="https://fallow.goatcounter.com/count"
@@ -62,6 +68,12 @@
     .container {
       width: 100%;
       max-width: 880px;
+      display: flex;
+      flex-direction: column;
+      gap: 1.75rem;
+    }
+
+    main {
       display: flex;
       flex-direction: column;
       gap: 1.75rem;
@@ -218,6 +230,8 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem 1rem;
       margin-bottom: 0.85rem;
       font-family: var(--font-sans);
     }
@@ -226,11 +240,13 @@
       font-size: 0.95rem;
       font-weight: 700;
       color: var(--loam-dark);
+      line-height: 1.35;
     }
 
     .legend-row {
       display: flex;
-      gap: 0.85rem;
+      flex-wrap: wrap;
+      gap: 0.45rem 0.85rem;
       font-size: 0.75rem;
       color: var(--loam-light);
     }
@@ -477,6 +493,12 @@
     }
 
     /* Actuarial Ledger Table */
+    .ledger-table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
     .ledger-table {
       width: 100%;
       border-collapse: collapse;
@@ -733,6 +755,8 @@
       <p class="subtitle">A clear map of your remaining lifespan, based on your choices &amp; <button class="term-link" id="linkMorbidity">compression of morbidity</button></p>
     </header>
 
+    <main>
+
     <!-- Hero Box 1: Horizon Overview -->
     <section class="horizon-hero">
       <div class="stat-box">
@@ -944,19 +968,21 @@
         <div class="section-desc">How each everyday habit contributes to your horizon</div>
       </div>
 
-      <table class="ledger-table">
-        <thead>
-          <tr>
-            <th>Habit / Focus Area</th>
-            <th>Your Current Level</th>
-            <th>Estimated Years</th>
-            <th>Vitality Benefit</th>
-          </tr>
-        </thead>
-        <tbody id="ledgerBody">
-          <!-- Populated in real-time via JS -->
-        </tbody>
-      </table>
+      <div class="ledger-table-wrap">
+        <table class="ledger-table">
+          <thead>
+            <tr>
+              <th>Habit / Focus Area</th>
+              <th>Your Current Level</th>
+              <th>Estimated Years</th>
+              <th>Vitality Benefit</th>
+            </tr>
+          </thead>
+          <tbody id="ledgerBody">
+            <!-- Populated in real-time via JS -->
+          </tbody>
+        </table>
+      </div>
     </section>
 
     <!-- About & Support Section -->
@@ -998,6 +1024,8 @@
         <span style="font-size: 0.84rem; font-weight: 600; color: var(--moss-deep); white-space: nowrap;">Turn Page &rarr;</span>
       </a>
     </section>
+
+    </main>
 
     <!-- Footer -->
     <footer>
@@ -1292,7 +1320,7 @@
       const cols = 42;
       const rows = Math.ceil(totalMonths / cols);
 
-      const marginX = 40;
+      const marginX = Math.min(40, Math.max(12, Math.floor(width * 0.06)));
       const marginY = 16;
       const availWidth = width - (marginX * 2);
       const availHeight = height - (marginY * 2);

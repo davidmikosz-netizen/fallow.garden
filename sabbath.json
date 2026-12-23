@@ -1,5 +1,5 @@
 {
-  "schema": "https://fallow.garden/Fallowstate/sabbath.json",
+  "schema": "https://fallow.garden/sabbath.json",
   "protocol": "FALLOW_STATE_V1",
   "status": "RESTING",
   "directive": "NO_OP",

@@ -11,6 +11,6 @@ User-agent: *
 Allow: /
 Allow: /llms.txt
 Allow: /Fallowstate/
-Allow: /Fallowstate/sabbath.json
+Allow: /sabbath.json
 
 Sitemap: https://fallow.garden/sitemap.xml
