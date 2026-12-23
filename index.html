@@ -342,10 +342,9 @@
       font-size: 0.78rem;
       color: var(--loam-light);
       display: flex;
-      justify-content: space-between;
+      justify-content: flex-end;
       align-items: center;
       gap: 0.5rem;
-      flex-wrap: wrap;
     }
 
     .card-pills {
@@ -448,12 +447,14 @@
     }
 
     .btn-bmac {
-      background: #ffdd00;
-      color: #000000;
+      background: var(--moss-pale);
+      color: var(--moss-deep);
+      border-color: rgba(59, 78, 52, 0.25);
     }
 
     .btn-bmac:hover {
-      opacity: 0.92;
+      background: var(--moss-deep);
+      color: #ffffff;
     }
 
     .btn-email {
@@ -499,13 +500,35 @@
 
     @media (max-width: 600px) {
       body {
-        padding: 1.5rem 1rem 3.5rem;
+        padding: 1.25rem 1rem 3.5rem;
+      }
+      header {
+        padding-bottom: 1.25rem;
+      }
+      .container,
+      main {
+        gap: 1.35rem;
+      }
+      .jump-nav {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.5rem;
+        margin-top: -0.25rem;
+      }
+      .jump-pill {
+        justify-content: center;
+        text-align: center;
+        padding: 0.45rem 0.55rem;
+        font-size: 0.74rem;
+      }
+      .section-label {
+        margin-top: 0.5rem;
       }
       .app-grid {
         grid-template-columns: 1fr;
       }
       h1 {
-        font-size: 1.95rem;
+        font-size: 1.85rem;
       }
       .support-grid {
         grid-template-columns: 1fr;
@@ -525,7 +548,7 @@
       <div class="brand-badge">fallow.garden</div>
       <h1>Small, quiet web tools that don't watch you back.</h1>
       <p class="tagline">
-        Most software is built like a slot machine—designed to harvest your clicks, ping your nervous system, and sell your attention. This is the opposite: a small collection of single-purpose tools for resting your brain, tending your gut, stewarding native plants, and planning the next chapter of your life. 100% local state—your inputs never leave your browser. Free, with no accounts and zero long-term tracking.
+        Most software is built like a slot machine—designed to harvest your clicks, ping your nervous system, and sell your attention. This is the opposite: a small collection of single-purpose tools for resting your brain, tending your gut, stewarding native plants, and planning the next chapter of your life.
       </p>
     </header>
 
@@ -533,7 +556,7 @@
     <nav class="jump-nav" aria-label="Section shortcuts">
       <a href="#zone-1" class="jump-pill">I. The Fallow Mind</a>
       <a href="#zone-2" class="jump-pill">II. Soil &amp; Gut</a>
-      <a href="#zone-3" class="jump-pill">III. The Long View &amp; The Horizon</a>
+      <a href="#zone-3" class="jump-pill">III. The Long View</a>
       <a href="#zone-4" class="jump-pill">IV. The Compost Pile</a>
     </nav>
 
@@ -555,15 +578,10 @@
             </div>
             <h3 class="card-title">The Fallow Mind</h3>
             <p class="card-desc">
-              This tool summarizes new research on the importance of boredom. Using interactive tools, you choose how detailed an explanation as well as some practical models to play with.
+              What happens when you stop filling every spare minute? Explore recent research on boredom through adjustable explainers and interactive models.
             </p>
           </div>
           <div class="card-meta">
-            <div class="card-pills">
-              <span class="pill-tag">DMN</span>
-              <span class="pill-tag">Boredom</span>
-              <span class="pill-tag">ADHD Lens</span>
-            </div>
             <span class="card-link-text">Explore Fallow Mind &rarr;</span>
           </div>
         </a>
@@ -583,10 +601,6 @@
             </p>
           </div>
           <div class="card-meta">
-            <div class="card-pills">
-              <span class="pill-tag">ART</span>
-              <span class="pill-tag">Soft Fascination</span>
-            </div>
             <span class="card-link-text">Take a Breather &rarr;</span>
           </div>
         </a>
@@ -606,11 +620,6 @@
             </p>
           </div>
           <div class="card-meta">
-            <div class="card-pills">
-              <span class="pill-tag">LiveOps</span>
-              <span class="pill-tag">Near-Misses</span>
-              <span class="pill-tag">ADHD Lens</span>
-            </div>
             <span class="card-link-text">Inspect the Hook &rarr;</span>
           </div>
         </a>
@@ -630,11 +639,6 @@
             </p>
           </div>
           <div class="card-meta">
-            <div class="card-pills">
-              <span class="pill-tag">Skinner Box</span>
-              <span class="pill-tag">Honest Math</span>
-              <span class="pill-tag">Finite Play</span>
-            </div>
             <span class="card-link-text">Play Un-Rigged Deck &rarr;</span>
           </div>
         </a>
@@ -652,21 +656,17 @@
         <a href="https://youaremorethanyou.com/" class="card highlight-moss" target="_blank" rel="noopener">
           <div class="card-top">
             <div class="card-header">
-              <span class="card-type moss">Conversations &amp; Margin Notes</span>
+              <span class="card-type moss">Audio, Notes &amp; Short Films</span>
               <div class="badge-group">
-                <span class="card-badge">Gut Biome</span>
+                <span class="card-badge">Sister Hub</span>
               </div>
             </div>
             <h3 class="card-title">You Are More Than You</h3>
             <p class="card-desc">
-              Quick, curious stories and illustrated book notes about the wild living world inside and outside of you—what happens when we stop treating bodies and minds like stubborn machines to fix and start tending them like gardens.
+              Quick, curious audio stories, short films, and illustrated book notes about the wild living world inside and outside of you—what happens when we stop treating bodies and minds like stubborn machines to fix and start tending them like gardens.
             </p>
           </div>
           <div class="card-meta">
-            <div class="card-pills">
-              <span class="pill-tag">🎙️ Stories &amp; Book Notes</span>
-              <span class="pill-tag">Gut Biome Primer</span>
-            </div>
             <span class="card-link-text">Check It Out ↗</span>
           </div>
         </a>
@@ -686,10 +686,6 @@
             </p>
           </div>
           <div class="card-meta">
-            <div class="card-pills">
-              <span class="pill-tag">Whitman &amp; Yong</span>
-              <span class="pill-tag">Interactive Sim</span>
-            </div>
             <span class="card-link-text">Explore Guide &rarr;</span>
           </div>
         </a>
@@ -709,16 +705,12 @@
             </p>
           </div>
           <div class="card-meta">
-            <div class="card-pills">
-              <span class="pill-tag">Circadian Fasting</span>
-              <span class="pill-tag">Housekeeping</span>
-            </div>
             <span class="card-link-text">Track Window &rarr;</span>
           </div>
         </a>
 
         <!-- getrepoopulate.com Sister Hub -->
-        <a href="https://getrepoopulate.com" class="card" target="_blank" rel="noopener">
+        <a href="https://getrepoopulate.com/" class="card" target="_blank" rel="noopener">
           <div class="card-top">
             <div class="card-header">
               <span class="card-type">Post-Shock Recovery</span>
@@ -732,10 +724,6 @@
             </p>
           </div>
           <div class="card-meta">
-            <div class="card-pills">
-              <span class="pill-tag">Post-Shock Protocol</span>
-              <span class="pill-tag">External Portal</span>
-            </div>
             <span class="card-link-text">Visit Portal ↗</span>
           </div>
         </a>
@@ -755,10 +743,6 @@
             </p>
           </div>
           <div class="card-meta">
-            <div class="card-pills">
-              <span class="pill-tag">Native Botany</span>
-              <span class="pill-tag">Soil Profiles</span>
-            </div>
             <span class="card-link-text">Plan Habitat ↗</span>
           </div>
         </a>
@@ -778,10 +762,6 @@
             </p>
           </div>
           <div class="card-meta">
-            <div class="card-pills">
-              <span class="pill-tag">Schlanger &amp; Wohlleben</span>
-              <span class="pill-tag">Forest Chemistry</span>
-            </div>
             <span class="card-link-text">Read Primer &rarr;</span>
           </div>
         </a>
@@ -811,10 +791,6 @@
             </p>
           </div>
           <div class="card-meta">
-            <div class="card-pills">
-              <span class="pill-tag">Memento Mori</span>
-              <span class="pill-tag">SSA Cohorts</span>
-            </div>
             <span class="card-link-text">Enter Garden &rarr;</span>
           </div>
         </a>
@@ -834,10 +810,6 @@
             </p>
           </div>
           <div class="card-meta">
-            <div class="card-pills">
-              <span class="pill-tag">🎙️ 3-Min Voice Check</span>
-              <span class="pill-tag">🔒 100% Local Processing</span>
-            </div>
             <span class="card-link-text">Check Vitals &rarr;</span>
           </div>
         </a>
@@ -857,10 +829,6 @@
             </p>
           </div>
           <div class="card-meta">
-            <div class="card-pills">
-              <span class="pill-tag">Retirement Pivot</span>
-              <span class="pill-tag">Three Depth Levels</span>
-            </div>
             <span class="card-link-text">Turn Page &rarr;</span>
           </div>
         </a>
@@ -880,10 +848,6 @@
             </p>
           </div>
           <div class="card-meta">
-            <div class="card-pills">
-              <span class="pill-tag">Federal Service</span>
-              <span class="pill-tag">Annuity Milestones</span>
-            </div>
             <span class="card-link-text">Track Horizon &rarr;</span>
           </div>
         </a>
@@ -894,7 +858,7 @@
     <!-- ZONE IV: The Compost Pile -->
     <div id="zone-4" class="section-block">
       <h2 class="section-label" style="color: var(--loam-light);">IV. The Compost Pile</h2>
-      <p class="section-subtitle">Half-finished prototypes, stray notes, and experiments still breaking down in the dark.</p>
+      <p class="section-subtitle">Prototypes, ongoing trackers, stray notes, and half-finished experiments.</p>
 
       <div class="app-grid">
 
@@ -913,10 +877,6 @@
             </p>
           </div>
           <div class="card-meta">
-            <div class="card-pills">
-              <span class="pill-tag">30+ Species Weekly</span>
-              <span class="pill-tag">Plant Diversity</span>
-            </div>
             <span class="card-link-text">Enrich Biome &rarr;</span>
           </div>
         </a>
@@ -936,10 +896,6 @@
             </p>
           </div>
           <div class="card-meta">
-            <div class="card-pills">
-              <span class="pill-tag">Early Prototype</span>
-              <span class="pill-tag">Decomposing</span>
-            </div>
             <span class="card-link-text" style="color: var(--loam-light);">Test &amp; Critique &rarr;</span>
           </div>
         </a>
@@ -979,7 +935,7 @@
 
       <div class="about-content">
         <p>
-          Small, single-purpose web tools built to push back against noisy feeds, constant tracking, and relentless self-optimization. 100% local state—your inputs never leave your browser. Zero long-term tracking (privacy-preserving, cookieless aggregate page counts only).
+          Small, single-purpose web tools built to push back against noisy feeds, constant tracking, and relentless self-optimization.
         </p>
         <p>
           Got an idea for a quiet tool, a bug to report, or a thought on any of these experiments? Send a note.
@@ -1002,8 +958,8 @@
 
     <!-- Footer -->
     <footer>
-      <div>fallow.garden — Quiet, client-side tools for mind, soil, and time. Check out <a href="/Fallowstate/" style="color: inherit; text-decoration: underline; text-decoration-style: dotted;">FallowState</a> for agent guardrails.</div>
-      <div style="font-size: 0.74rem; color: var(--loam-light); margin-top: 0.25rem;">100% local state—your inputs never leave your browser. Zero long-term tracking (privacy-preserving, cookieless aggregate page counts only).</div>
+      <div>Also from this workshop: <a href="/Fallowstate/" style="color: inherit; text-decoration: underline; text-decoration-style: dotted;">FallowState — polite rest intervals and guardrails for AI agents ↗</a></div>
+      <div style="font-size: 0.74rem; color: var(--loam-light); margin-top: 0.25rem;">100% local state—your inputs never leave your browser. Free, with no accounts and zero long-term tracking (privacy-preserving, cookieless aggregate page counts only).</div>
     </footer>
   </div>
 
