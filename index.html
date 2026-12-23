@@ -125,67 +125,15 @@
       line-height: 1.65;
     }
 
-    /* Hero Hook & Deeper-Dive Slot */
-    .hero-media {
-      margin-top: 1.25rem;
-      max-width: 680px;
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
+    /* Library Companion Note */
+    .library-companion-note {
+      font-size: 0.88rem;
+      color: var(--loam-light);
+      line-height: 1.55;
+      margin-top: 0.25rem;
     }
 
-    .hero-video-frame {
-      border-radius: var(--radius-md);
-      overflow: hidden;
-      border: 1px solid var(--sand-border);
-      background: #1c1611;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .hero-video-frame video {
-      width: 100%;
-      display: block;
-    }
-
-    .hero-followup-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 0.75rem;
-      flex-wrap: wrap;
-      background: var(--parchment-warm);
-      border: 1px solid var(--sand-border);
-      border-radius: var(--radius-sm);
-      padding: 0.65rem 0.95rem;
-      font-size: 0.86rem;
-      color: var(--loam-mid);
-    }
-
-    .hero-followup-link {
-      color: var(--moss-deep);
-      font-weight: 600;
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
-
-    .hero-followup-link:hover {
-      color: var(--terracotta);
-    }
-
-    /* Audio Callout */
-    .audio-callout {
-      background: var(--parchment-warm);
-      border: 1px solid var(--sand-border);
-      border-left: 3px solid var(--moss-mid);
-      border-radius: var(--radius-sm);
-      padding: 0.95rem 1.15rem;
-      font-size: 0.92rem;
-      color: var(--loam-mid);
-      line-height: 1.65;
-      margin-top: 1rem;
-    }
-
-    .audio-callout a {
+    .library-companion-note a {
       color: var(--moss-deep);
       font-weight: 600;
       text-decoration: underline;
@@ -193,7 +141,7 @@
       transition: color 0.15s ease;
     }
 
-    .audio-callout a:hover {
+    .library-companion-note a:hover {
       color: var(--terracotta);
     }
 
@@ -265,43 +213,6 @@
       color: var(--loam-light);
       margin-bottom: 0.9rem;
       line-height: 1.5;
-    }
-
-    /* Section Intro Video Clip */
-    .section-clip {
-      background: var(--parchment-card);
-      border: 1px solid var(--sand-border);
-      border-radius: var(--radius-md);
-      padding: 0.9rem 1rem 1rem;
-      margin-bottom: 1.15rem;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .section-clip-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 0.5rem;
-      margin-bottom: 0.65rem;
-      font-size: 0.78rem;
-      color: var(--loam-light);
-    }
-
-    .section-clip-label {
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--moss-deep);
-      font-size: 0.7rem;
-    }
-
-    .section-clip video {
-      width: 100%;
-      max-height: 360px;
-      object-fit: cover;
-      display: block;
-      border-radius: var(--radius-sm);
-      background: #1c1611;
     }
 
     /* Grid Layout */
@@ -616,35 +527,6 @@
       <p class="tagline">
         Most software is built like a slot machine—designed to harvest your clicks, ping your nervous system, and sell your attention. This is the opposite: a small collection of single-purpose tools for resting your brain, tending your gut, stewarding native plants, and planning the next chapter of your life. 100% local state—your inputs never leave your browser. Free, with no accounts and zero long-term tracking.
       </p>
-<div class="hero-media">
-        <div class="hero-video-frame">
-          <video
-            controls
-            preload="metadata"
-            playsinline
-            aria-label="fallow.garden introduction with Chip, Fern, and Odo">
-            <source src="/NewFallowIntro.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-          </video>
-        </div>
-
-        <div class="hero-followup-bar">
-          <span><strong>Part 2:</strong> The short walkthrough from Chip, Fern, and Odo</span>
-        </div>
-
-        <div class="hero-video-frame">
-          <video
-            controls
-            preload="metadata"
-            playsinline
-            aria-label="Part 2 walkthrough with Chip, Fern, and Odo">
-            <!-- Verify exact uppercase/lowercase spelling of your file in GitHub -->
-            <source src="/NEWFallowintropart2.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-          </video>
-        </div>
-      </div>
-
     </header>
 
     <!-- Category Quick-Jump Bar -->
@@ -661,18 +543,6 @@
       <h2 class="section-label">I. The Fallow Mind</h2>
       <p class="section-subtitle">Tools for stepping out of the algorithmic feed, seeing how rigged games hook your brain, and giving your Default Mode Network room to wander.</p>
 
-      <div class="section-clip">
-        <div class="section-clip-header">
-          <span class="section-clip-label">Section Clip</span>
-          <span>Zone I Intro</span>
-        </div>
-        <video controls preload="metadata" playsinline>
-          <!-- Chip explains the section -->
-          <source src="/Chip2Section.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-      </div>
-
       <div class="app-grid">
         <!-- The Fallow Mind -->
         <a href="/episodes/boredom/" class="card highlight-moss">
@@ -683,7 +553,7 @@
                 <span class="card-badge">Neural Soil</span>
               </div>
             </div>
-            <h3 class="card-title">The Fallow Mind</h2>
+            <h3 class="card-title">The Fallow Mind</h3>
             <p class="card-desc">
               This tool summarizes new research on the importance of boredom. Using interactive tools, you choose how detailed an explanation as well as some practical models to play with.
             </p>
@@ -707,7 +577,7 @@
                 <span class="card-badge">Micro-Breaks</span>
               </div>
             </div>
-            <h3 class="card-title">Attention Restore</h2>
+            <h3 class="card-title">Attention Restore</h3>
             <p class="card-desc">
               Directed focus is a finite battery, not a moral virtue. Based on Attention Restoration Theory, this short tool walks you through zero-input breaks and "soft fascination"—giving your prefrontal cortex a breather without turning rest into another productivity chore.
             </p>
@@ -730,7 +600,7 @@
                 <span class="card-badge">LiveOps Primer</span>
               </div>
             </div>
-            <h3 class="card-title">The Algorithmic Hook</h2>
+            <h3 class="card-title">The Algorithmic Hook</h3>
             <p class="card-desc">
               Free-to-play games don't just deal random cards—they watch how long you hesitate, when you get frustrated, and when you're likely to quit, then quietly tilt the odds to keep you on the hook. Peek behind the curtain at how dynamic rigging works and test what a player profile looks like from the inside.
             </p>
@@ -754,7 +624,7 @@
                 <span class="card-badge">Playable Lab</span>
               </div>
             </div>
-            <h3 class="card-title">Glass-Box Solitaire</h2>
+            <h3 class="card-title">Glass-Box Solitaire</h3>
             <p class="card-desc">
               A playable game of Klondike with the hood popped off. Watch a live algorithm stack your draw pile to manufacture "almost won" hands—then flip four switches to turn off the manipulation and play with an honest deck.
             </p>
@@ -776,22 +646,10 @@
       <h2 class="section-label">II. Soil &amp; Gut</h2>
       <p class="section-subtitle">Guides, trackers, and sister hubs for tending your gut biome, planning native Mid-Atlantic pollinator beds, and treating living systems like gardens instead of machines.</p>
 
-      <div class="section-clip">
-        <div class="section-clip-header">
-          <span class="section-clip-label">Section Clip</span>
-          <span>Zone II Intro</span>
-        </div>
-        <video controls preload="metadata" playsinline>
-          <!-- Fern explains the section -->
-          <source src="/Fern2section.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-      </div>
-
       <div class="app-grid">
 
         <!-- You Are More Than You (Conversations and Margin Notes) -->
-        <a href="https://youaremorethanyou.com" class="card highlight-moss" target="_blank" rel="noopener">
+        <a href="https://youaremorethanyou.com/" class="card highlight-moss" target="_blank" rel="noopener">
           <div class="card-top">
             <div class="card-header">
               <span class="card-type moss">Conversations &amp; Margin Notes</span>
@@ -799,7 +657,7 @@
                 <span class="card-badge">Gut Biome</span>
               </div>
             </div>
-            <h3 class="card-title">You Are More Than You</h2>
+            <h3 class="card-title">You Are More Than You</h3>
             <p class="card-desc">
               Quick, curious stories and illustrated book notes about the wild living world inside and outside of you—what happens when we stop treating bodies and minds like stubborn machines to fix and start tending them like gardens.
             </p>
@@ -822,7 +680,7 @@
                 <span class="card-badge">Interactive Sim</span>
               </div>
             </div>
-            <h3 class="card-title">The Multitudes Within</h2>
+            <h3 class="card-title">The Multitudes Within</h3>
             <p class="card-desc">
               A plain-spoken guide to what's actually going on in your gut—no hype, no miracle cures. Pick the level of detail you want (from everyday metaphors to deeper physiology) and see how daily habits shift the balance in an interactive simulator.
             </p>
@@ -845,7 +703,7 @@
                 <span class="card-badge">Gentle Refeed</span>
               </div>
             </div>
-            <h3 class="card-title">Metabolic &amp; Gut Biome Counter</h2>
+            <h3 class="card-title">Metabolic &amp; Gut Biome Counter</h3>
             <p class="card-desc">
               Log when you last ate and see a straightforward breakdown of what's shifting as the hours pass—along with unhurried ideas for breaking a fast gently instead of diving straight into a heavy meal.
             </p>
@@ -868,7 +726,7 @@
                 <span class="card-badge">Sister Hub</span>
               </div>
             </div>
-            <h3 class="card-title">Re-Poopulate</h2>
+            <h3 class="card-title">Re-Poopulate</h3>
             <p class="card-desc">
               When antibiotics, a stomach bug, or a procedure clears out the local flora, it takes deliberate care to rebuild. Practical food guidance for the weeks after a major reset, without the internet pseudoscience.
             </p>
@@ -891,7 +749,7 @@
                 <span class="card-badge">Sister Hub</span>
               </div>
             </div>
-            <h3 class="card-title">Better-Fly Maryland</h2>
+            <h3 class="card-title">Better-Fly Maryland</h3>
             <p class="card-desc">
               A practical planner for turning Maryland and Mid-Atlantic yards into real habitat for native pollinators, birds, and beneficial insects. Match soil conditions, stagger bloom times from spring through fall, and pick plants that can actually hold their own against deer.
             </p>
@@ -914,7 +772,7 @@
                 <span class="card-badge">Living Systems</span>
               </div>
             </div>
-            <h3 class="card-title">Landscape &amp; Living Ecology</h2>
+            <h3 class="card-title">Landscape &amp; Living Ecology</h3>
             <p class="card-desc">
               Plants aren't quiet background scenery—they trade chemical signals, shift local microclimates, and shape the air around them. A multi-level primer on forest chemistry, plant agency, and how to act like a real participant in your own patch of land.
             </p>
@@ -928,39 +786,6 @@
           </div>
         </a>
 
-        <!-- Spot Animation Video Card -->
-        <div class="card highlight-moss">
-          <div class="card-top">
-            <div class="card-header">
-              <span class="card-type moss">Video Feature</span>
-              <div class="badge-group">
-                <span class="card-badge badge-new">60-Sec Spot</span>
-              </div>
-            </div>
-            <h3 class="card-title">Tending the Biome</h2>
-            <p class="card-desc" style="margin-bottom: 1rem;">
-              An animated look at rebuilding your internal ecosystem after antibiotics or disruptions.
-            </p>
-            <div style="border-radius: var(--radius-sm); overflow: hidden; background: #000; box-shadow: var(--shadow-sm);">
-              <video
-                controls
-                preload="metadata"
-                playsinline
-                style="width: 100%; display: block; border-radius: var(--radius-sm);">
-                <source src="/getrenew2.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-              </video>
-            </div>
-          </div>
-          <div class="card-meta">
-            <div class="card-pills">
-              <span class="pill-tag">Animated Story</span>
-              <span class="pill-tag">Microbiome</span>
-            </div>
-            <a href="https://getrepoopulate.com" target="_blank" rel="noopener" class="card-link-text">Explore Protocol ↗</a>
-          </div>
-        </div>
-
       </div>
     </div>
 
@@ -968,18 +793,6 @@
     <div id="zone-3" class="section-block">
       <h2 class="section-label">III. The Long View &amp; The Horizon</h2>
       <p class="section-subtitle">Quiet calculators and check-ins for finite days, spoken memory baselines, post-career pivots, and federal retirement milestones—kept local and unhurried.</p>
-
-      <div class="section-clip">
-        <div class="section-clip-header">
-          <span class="section-clip-label">Section Clip</span>
-          <span>Zone III Intro</span>
-        </div>
-        <video controls preload="metadata" playsinline>
-          <!-- Odo explains -->
-          <source src="/Odo2section.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-      </div>
 
       <div class="app-grid">
 
@@ -992,7 +805,7 @@
                 <span class="card-badge">SSA Cohorts</span>
               </div>
             </div>
-            <h3 class="card-title">The Garden of Finite Days</h2>
+            <h3 class="card-title">The Garden of Finite Days</h3>
             <p class="card-desc">
               A sober, practical look at the calendar you actually have left. Built on current U.S. actuarial data and a few honest inputs about your habits, it turns abstract life expectancy into remaining springs, weekends, and high-energy seasons—not to scare you, just to clarify what deserves your time.
             </p>
@@ -1015,7 +828,7 @@
                 <span class="card-badge badge-new">100% Local</span>
               </div>
             </div>
-            <h3 class="card-title">Word Recall &amp; Verbal Vitals</h2>
+            <h3 class="card-title">Word Recall &amp; Verbal Vitals</h3>
             <p class="card-desc">
               Speak freely for three minutes to establish a personal baseline for word retrieval, vocabulary range, and idea density. Everything is analyzed locally in your browser—no audio ever leaves your device—and paired with a grounded check on everyday culprits like poor sleep, stress, and hearing fatigue.
             </p>
@@ -1038,7 +851,7 @@
                 <span class="card-badge badge-proto">Three Depth Levels</span>
               </div>
             </div>
-            <h3 class="card-title">Next Chapter</h2>
+            <h3 class="card-title">Next Chapter</h3>
             <p class="card-desc">
               Stepping away from a long career involves more than a spreadsheet—it means rebuilding your days, identity, and routines from scratch. Explore three levels of depth and small, low-stakes daily experiments to test what comes after the 9-to-5 without forcing a grand five-year plan.
             </p>
@@ -1061,7 +874,7 @@
                 <span class="card-badge">For U.S. Federal Employees</span>
               </div>
             </div>
-            <h3 class="card-title">FERS Retirement Countdown</h2>
+            <h3 class="card-title">FERS Retirement Countdown</h3>
             <p class="card-desc">
               A straightforward horizon planner for federal civil servants. Map out your remaining working days, check key annuity benchmarks, and watch the steady shift from institutional schedules toward your own time—all calculated privately on your machine.
             </p>
@@ -1083,19 +896,6 @@
       <h2 class="section-label" style="color: var(--loam-light);">IV. The Compost Pile</h2>
       <p class="section-subtitle">Half-finished prototypes, stray notes, and experiments still breaking down in the dark.</p>
 
-      <!-- Zone IV video clip commented out while awaiting final video upload
-      <div class="section-clip">
-        <div class="section-clip-header">
-          <span class="section-clip-label">Section Clip</span>
-          <span>Zone IV Intro</span>
-        </div>
-        <video controls preload="metadata" playsinline>
-          <source src="/ZONE_4_CLIP.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-      </div>
-      -->
-
       <div class="app-grid">
 
         <!-- The Inner Meadow (Moved to The Compost Pile) -->
@@ -1107,7 +907,7 @@
                 <span class="card-badge">Ferments</span>
               </div>
             </div>
-            <h3 class="card-title">The Inner Meadow</h2>
+            <h3 class="card-title">The Inner Meadow</h3>
             <p class="card-desc">
               Just like a yard thrives on variety rather than a monoculture lawn, your gut microbes like mixed company. Track your weekly tally across 100+ plant foods—aiming toward 30+ different species—alongside fermented foods and your daily digestive rest window to keep the neighborhood lively.
             </p>
@@ -1130,7 +930,7 @@
                 <span class="card-badge">Needs Feedback</span>
               </div>
             </div>
-            <h3 class="card-title">Digital Thought Composter</h2>
+            <h3 class="card-title">Digital Thought Composter</h3>
             <p class="card-desc">
               A messy early experiment for dropping looping, ruminative thoughts into a quiet space to break down instead of turning them over in your head all afternoon. Still rough around the edges—try it out and tell me what works, what feels clunky, and what's missing.
             </p>
@@ -1166,9 +966,9 @@
         </a>
       </div>
 
-      <div class="audio-callout">
-        🎙️ <strong>Conversations and Margin Notes:</strong> Quick, curious stories and illustrated book notes about the wild living world inside and outside of you.  What happens when we stop treating bodies and minds like stubborn machines to fix and start tending them like gardens. <a href="https://youaremorethanyou.com" target="_blank" rel="noopener">Check out <em>You Are More Than You</em> ↗</a>
-      </div>
+      <p class="library-companion-note">
+        Audio stories, margin notes, and short films live over at <a href="https://youaremorethanyou.com/" target="_blank" rel="noopener">youaremorethanyou.com ↗</a>
+      </p>
     </section>
 
     <!-- About & Support Section -->
